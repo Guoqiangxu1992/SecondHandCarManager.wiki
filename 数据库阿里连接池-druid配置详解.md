@@ -1,5 +1,4 @@
-<context:property-placeholder location="classpath:properties/jdbc.properties" ignore-unresolvable="true"/>
-	<!-- 阿里 druid 数据库连接池 -->  
+
   <bean id = "dataSource" class = "com.alibaba.druid.pool.DruidDataSource" init-method="init" destroy-method = "close" >    
        <!-- 数据库基本信息配置 -->  
        <property name = "url" value = "${jdbc.url}" />    
